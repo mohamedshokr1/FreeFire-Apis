@@ -48,15 +48,6 @@ const like = new LikeAPI();
 await like.sendLikes('target_uid', 'IND', 100);
 ```
 
-## HTTP server
-
-```bash
-npm run build
-npm start
-```
-
-It listens on `PORT` (default 8080) and serves `/search?name=`, `/players/{uid}`, `/players/{uid}/stats` and `/players/{uid}/items`. It logs in with the guest pool in `config/credentials`. Set `API_KEY` to require it in an `x-api-key` header or a `?key=` parameter.
-
 ## Game updates
 
 Free Fire ships a new OB every few weeks. The library looks up the current client version and login host on its own, so most updates need nothing from you. If you ever need to pin a version, you can do it per call, per instance, or through an environment variable:
